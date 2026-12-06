@@ -1,0 +1,22 @@
+# Berkas sistem / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Swap & backup editor
+*.swp
+*.swo
+*.swn
+*~
+.*.swp
+.*.swo
+
+# Folder editor
+.idea/
+.vscode/
+
+# Log
+*.log
+
+# Foto asli resolusi penuh (tidak perlu di repo)
+assets/foto-asli.jpg
